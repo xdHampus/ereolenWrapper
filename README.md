@@ -1,5 +1,11 @@
 # ereolenWrapper
 
+> [!IMPORTANT]
+> **eReolen stopped lending on 17 November 2026, and the Danish libraries' e-books moved to Biblo, so
+> borrowing through this wrapper no longer works. Its successor is
+> [dk-library-reader](https://github.com/xdHampus/dk-library-reader): libbiblo, a C++ library for
+> Biblo's API, with a KOReader plugin and a Kindle app built on it.**
+
 A C++20 client for the JSON-RPC API behind [eReolen.dk](https://ereolen.dk), the
 Danish public libraries' e-book service. Optionally builds as a Lua 5.1 module,
 which is how [ereolen.koplugin](https://github.com/xdHampus/ereolen.koplugin)
